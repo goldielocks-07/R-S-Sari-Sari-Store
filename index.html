@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>R&amp;S Sari-Sari Store</title>
-<meta name="claude:search" content="R&amp;S Sari-Sari Store: a sari-sari store price list and bill calculator. Browse products by category (Essentials, Snacks, Drinks, Others), tap items to build a customer’s bill, and enter cash to see the change. Prices load from a products.json file; edits can be exported back to that file. Looks like a hand-painted store price board in blue and yellow.">
+<meta name="claude:search" content="R&amp;S Sari-Sari Store: a sari-sari store price list and bill calculator. Browse products by category (Candy, Liquor, Biscuits, Condiments, Chips, Drinks and more), tap items to build a customer’s bill, and enter cash to see the change. Prices load from a products.json file; edits can be exported back to that file. Looks like a hand-painted store price board in blue and yellow.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
 <style>
@@ -35,6 +35,7 @@ header,main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:m
 #bar{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0}
+@media(min-width:720px){.chips{flex-wrap:wrap;overflow-x:visible}}
 .chip{border:0;background:var(--chip);border-radius:999px;padding:7px 14px;font-weight:600;white-space:nowrap}
 .chip.on{background:var(--sign);color:var(--signink)}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -120,11 +121,8 @@ h2{margin:0;padding:12px 14px;font-size:1.05rem;border-bottom:1px solid var(--li
 </div></main>
 <button id="bar" data-a="tobill"><span id="bcount">No items yet</span><span id="btotal">₱0.00</span></button>
 <script>
-const KEY="tindahan-draft-v2",CATS=["Essentials","Snacks","Drinks","Others"];
-const SEED=[["Essentials","Rice (1 kg)",56],["Essentials","Sugar (¼ kg)",20],["Essentials","Salt (pack)",10],["Essentials","Cooking oil (sachet)",12],["Essentials","Soy sauce (sachet)",5],["Essentials","Egg (each)",9],["Essentials","Instant noodles",14],["Essentials","Canned sardines",24],
-["Snacks","Chips (small)",10],["Snacks","Crackers (pack)",8],["Snacks","Chocolate bar",12],["Snacks","Candy (each)",1],["Snacks","Peanuts (pack)",5],
-["Drinks","Softdrink (sakto)",15],["Drinks","Bottled water (500 ml)",15],["Drinks","3-in-1 coffee (sachet)",8],["Drinks","Powdered juice (sachet)",6],
-["Others","Shampoo (sachet)",7],["Others","Detergent (sachet)",8],["Others","Bath soap",25],["Others","Matches",3]];
+const KEY="tindahan-draft-v2",CATS=["Candy", "Liquor", "Biscuits", "Condiments", "Cigarettes", "Personal care", "Chips", "Drinks", "Canned goods", "Household Cleaning", "Others"];
+const SEED=[["Candy", "Candy (each)", 1], ["Candy", "Lollipop", 3], ["Candy", "Chocolate bar", 12], ["Liquor", "Beer (bottle)", 45], ["Liquor", "Gin (350 ml)", 95], ["Biscuits", "Crackers (pack)", 8], ["Biscuits", "Sandwich biscuit", 7], ["Biscuits", "Cookies (pack)", 10], ["Condiments", "Soy sauce (sachet)", 5], ["Condiments", "Vinegar (sachet)", 5], ["Condiments", "Salt (pack)", 10], ["Condiments", "Cooking oil (sachet)", 12], ["Condiments", "Sugar (¼ kg)", 20], ["Cigarettes", "Cigarettes (per stick)", 8], ["Cigarettes", "Cigarettes (pack)", 150], ["Personal care", "Shampoo (sachet)", 7], ["Personal care", "Toothpaste (sachet)", 10], ["Personal care", "Bath soap", 25], ["Chips", "Chips (small)", 10], ["Chips", "Chips (large)", 25], ["Chips", "Peanuts (pack)", 5], ["Drinks", "Softdrink (sakto)", 15], ["Drinks", "Bottled water (500 ml)", 15], ["Drinks", "3-in-1 coffee (sachet)", 8], ["Drinks", "Powdered juice (sachet)", 6], ["Canned goods", "Canned sardines", 24], ["Canned goods", "Corned beef", 38], ["Household Cleaning", "Detergent (sachet)", 8], ["Household Cleaning", "Dishwashing liquid (sachet)", 7], ["Household Cleaning", "Bleach (sachet)", 8], ["Others", "Rice (1 kg)", 56], ["Others", "Egg (each)", 9], ["Others", "Instant noodles", 14], ["Others", "Matches", 3]];
 let products=[],base="",hasDraft=false,fromFile=true,cart={},cat="All",q="",edit=false,armed=null,total=0;
 const toItems=l=>l.map((p,i)=>({id:"p"+i,cat:p.category,name:String(p.name),price:Number(p.price)||0}));
 async function init(){
