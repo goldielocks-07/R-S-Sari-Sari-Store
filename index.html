@@ -30,7 +30,11 @@ main{padding:14px 16px 110px}
 .grid>section{min-width:0}
 .chips{max-width:100%}
 @media(min-width:720px){.grid{grid-template-columns:1.25fr 1fr;align-items:start}#bill{position:sticky;top:12px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto}#bar{display:none}main{padding-bottom:40px}}
-@media(min-width:1000px){.grid{grid-template-columns:1.6fr 1fr;gap:24px}#app:not(.edit) #list{display:grid;grid-template-columns:1fr 1fr}#app:not(.edit) #list .row{border-right:1px solid var(--line)}#app:not(.edit) #list .row:nth-child(2n){border-right:0}}
+@media(min-width:1000px){.grid{grid-template-columns:1.6fr 1fr;gap:24px}}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.pager button{border:0;background:var(--sign);color:var(--signink);border-radius:8px;padding:10px 16px;font-weight:700;min-width:96px}
+.pager button:disabled{opacity:.35;cursor:default}
+.pager span{color:var(--mut);font-size:.9rem}
 @media(min-width:1200px){body{font-size:17px}header{padding-top:24px;padding-bottom:18px}}
 @media(max-width:480px){div.row{flex-wrap:wrap}div.row .nm{flex:1 1 100%}div.row .pe{flex:1}.amt{min-width:62px}.sum{padding:12px}}
 header,main{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -98,6 +102,7 @@ h2{margin:0;padding:12px 14px;font-size:1.05rem;border-bottom:1px solid var(--li
     <input class="search" id="q" type="search" placeholder="Search item" aria-label="Search item">
     <div class="chips" id="chips"></div>
     <div class="panel" id="list"></div>
+    <div class="pager" id="pager"></div>
     <form class="panel addbox" id="add">
       <input class="nm" id="aname" placeholder="New item name" required>
       <input id="aprice" type="number" step="0.25" min="0" inputmode="decimal" placeholder="Price" required>
@@ -126,6 +131,7 @@ h2{margin:0;padding:12px 14px;font-size:1.05rem;border-bottom:1px solid var(--li
 const KEY="tindahan-draft-v2",CATS=["Candy", "Liquor", "Biscuits", "Condiments", "Cigarettes", "Personal care", "Chips", "Drinks", "Canned goods", "Household Cleaning", "Others"];
 const SEED=[["Candy", "Candy (each)", 1], ["Candy", "Lollipop", 3], ["Candy", "Chocolate bar", 12], ["Liquor", "Beer (bottle)", 45], ["Liquor", "Gin (350 ml)", 95], ["Biscuits", "Crackers (pack)", 8], ["Biscuits", "Sandwich biscuit", 7], ["Biscuits", "Cookies (pack)", 10], ["Condiments", "Soy sauce (sachet)", 5], ["Condiments", "Vinegar (sachet)", 5], ["Condiments", "Salt (pack)", 10], ["Condiments", "Cooking oil (sachet)", 12], ["Condiments", "Sugar (¼ kg)", 20], ["Cigarettes", "Cigarettes (per stick)", 8], ["Cigarettes", "Cigarettes (pack)", 150], ["Personal care", "Shampoo (sachet)", 7], ["Personal care", "Toothpaste (sachet)", 10], ["Personal care", "Bath soap", 25], ["Chips", "Chips (small)", 10], ["Chips", "Chips (large)", 25], ["Chips", "Peanuts (pack)", 5], ["Drinks", "Softdrink (sakto)", 15], ["Drinks", "Bottled water (500 ml)", 15], ["Drinks", "3-in-1 coffee (sachet)", 8], ["Drinks", "Powdered juice (sachet)", 6], ["Canned goods", "Canned sardines", 24], ["Canned goods", "Corned beef", 38], ["Household Cleaning", "Detergent (sachet)", 8], ["Household Cleaning", "Dishwashing liquid (sachet)", 7], ["Household Cleaning", "Bleach (sachet)", 8], ["Others", "Rice (1 kg)", 56], ["Others", "Egg (each)", 9], ["Others", "Instant noodles", 14], ["Others", "Matches", 3]];
 let products=[],base="",hasDraft=false,fromFile=true,cart={},cat="All",q="",edit=false,armed=null,total=0;
+let page=0;const PER=5;
 const toItems=l=>l.map((p,i)=>({id:"p"+i,cat:p.category,name:String(p.name),price:Number(p.price)||0}));
 async function init(){
   let data;fromFile=true;hasDraft=false;
@@ -160,7 +166,10 @@ function renderChips(){
   $("#acat").innerHTML=CATS.map(c=>`<option>${c}</option>`).join("");
 }
 function renderList(){
-  const items=products.filter(p=>(cat==="All"||p.cat===cat)&&p.name.toLowerCase().includes(q));
+  const all=products.filter(p=>(cat==="All"||p.cat===cat)&&p.name.toLowerCase().includes(q));
+  const pages=Math.max(1,Math.ceil(all.length/PER));page=Math.min(Math.max(page,0),pages-1);
+  const items=all.slice(page*PER,page*PER+PER);
+  $("#pager").innerHTML=pages>1?`<button data-a="prev"${page===0?" disabled":""}>Back</button><span>Page ${page+1} of ${pages}</span><button data-a="next"${page===pages-1?" disabled":""}>Next</button>`:"";
   $("#list").innerHTML=items.length?items.map(p=>edit
     ?`<div class="row" data-id="${p.id}"><input class="nm" data-f="name" value="${esc(p.name)}" aria-label="Item name"><span class="pe">₱<input type="number" data-f="price" step="0.25" min="0" inputmode="decimal" value="${p.price}" aria-label="Price"></span><button class="del" data-a="del">Delete</button></div>`
     :`<button class="row item" data-a="add" data-id="${p.id}"><span class="n">${esc(p.name)}<small>${p.cat}</small></span><span class="price">${money(p.price)}</span><span class="plus" aria-hidden="true">+</span></button>`
@@ -197,7 +206,9 @@ document.addEventListener("click",e=>{
   if(a==="add"){cart[id]=(cart[id]||0)+1;renderBill()}
   else if(a==="inc"){cart[id]++;renderBill()}
   else if(a==="dec"){if(--cart[id]<=0)delete cart[id];renderBill()}
-  else if(a==="cat"){cat=b.dataset.c;renderChips();renderList()}
+  else if(a==="cat"){cat=b.dataset.c;page=0;renderChips();renderList()}
+  else if(a==="prev"){page--;renderList()}
+  else if(a==="next"){page++;renderList()}
   else if(a==="mode"){edit=!edit;disarm();b.textContent=edit?"Done":"Edit prices";b.classList.toggle("on",edit);$("#app").classList.toggle("edit",edit);renderList()}
   else if(a==="del"){if(arm(b,"Sure?")){products=products.filter(p=>p.id!==id);delete cart[id];armed=null;save();renderList();renderBill()}}
   else if(a==="copy"){copyJSON()}
@@ -220,7 +231,7 @@ $("#add").addEventListener("submit",e=>{
   products.push({id:"p"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),cat:$("#acat").value,name,price});
   save();$("#aname").value="";$("#aprice").value="";renderList();$("#aname").focus();
 });
-$("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();renderList()});
+$("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();page=0;renderList()});
 $("#cash").addEventListener("input",updateChange);
 init();
 </script>
