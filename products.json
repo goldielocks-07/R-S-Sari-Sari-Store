@@ -1,0 +1,110 @@
+{
+  "updated": "2026-12-13T00:00:00Z",
+  "products": [
+    {
+      "category": "Essentials",
+      "name": "Rice (1 kg)",
+      "price": 56
+    },
+    {
+      "category": "Essentials",
+      "name": "Sugar (¼ kg)",
+      "price": 20
+    },
+    {
+      "category": "Essentials",
+      "name": "Salt (pack)",
+      "price": 10
+    },
+    {
+      "category": "Essentials",
+      "name": "Cooking oil (sachet)",
+      "price": 12
+    },
+    {
+      "category": "Essentials",
+      "name": "Soy sauce (sachet)",
+      "price": 5
+    },
+    {
+      "category": "Essentials",
+      "name": "Egg (each)",
+      "price": 9
+    },
+    {
+      "category": "Essentials",
+      "name": "Instant noodles",
+      "price": 14
+    },
+    {
+      "category": "Essentials",
+      "name": "Canned sardines",
+      "price": 24
+    },
+    {
+      "category": "Snacks",
+      "name": "Chips (small)",
+      "price": 10
+    },
+    {
+      "category": "Snacks",
+      "name": "Crackers (pack)",
+      "price": 8
+    },
+    {
+      "category": "Snacks",
+      "name": "Chocolate bar",
+      "price": 12
+    },
+    {
+      "category": "Snacks",
+      "name": "Candy (each)",
+      "price": 1
+    },
+    {
+      "category": "Snacks",
+      "name": "Peanuts (pack)",
+      "price": 5
+    },
+    {
+      "category": "Drinks",
+      "name": "Softdrink (sakto)",
+      "price": 15
+    },
+    {
+      "category": "Drinks",
+      "name": "Bottled water (500 ml)",
+      "price": 15
+    },
+    {
+      "category": "Drinks",
+      "name": "3-in-1 coffee (sachet)",
+      "price": 8
+    },
+    {
+      "category": "Drinks",
+      "name": "Powdered juice (sachet)",
+      "price": 6
+    },
+    {
+      "category": "Others",
+      "name": "Shampoo (sachet)",
+      "price": 7
+    },
+    {
+      "category": "Others",
+      "name": "Detergent (sachet)",
+      "price": 8
+    },
+    {
+      "category": "Others",
+      "name": "Bath soap",
+      "price": 25
+    },
+    {
+      "category": "Others",
+      "name": "Matches",
+      "price": 3
+    }
+  ]
+}
