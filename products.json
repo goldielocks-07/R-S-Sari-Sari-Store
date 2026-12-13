@@ -1,99 +1,34 @@
 {
-  "updated": "2026-12-13T09:19:53Z",
+  "updated": "2026-12-13T16:15:05.237Z",
   "products": [
     {
       "category": "Candy",
-      "name": "Candy (each)",
-      "price": 1
-    },
-    {
-      "category": "Candy",
-      "name": "Lollipop",
-      "price": 3
-    },
-    {
-      "category": "Candy",
-      "name": "Chocolate bar",
-      "price": 12
-    },
-    {
-      "category": "Liquor",
-      "name": "Beer (bottle)",
-      "price": 45
-    },
-    {
-      "category": "Liquor",
-      "name": "Gin (350 ml)",
-      "price": 95
-    },
-    {
-      "category": "Biscuits",
-      "name": "Crackers (pack)",
-      "price": 8
-    },
-    {
-      "category": "Biscuits",
-      "name": "Sandwich biscuit",
-      "price": 7
-    },
-    {
-      "category": "Biscuits",
-      "name": "Cookies (pack)",
-      "price": 10
-    },
-    {
-      "category": "Condiments",
-      "name": "Soy sauce (sachet)",
+      "name": "Candy (4 pieces)",
       "price": 5
     },
     {
-      "category": "Condiments",
-      "name": "Vinegar (sachet)",
-      "price": 5
-    },
-    {
-      "category": "Condiments",
-      "name": "Salt (pack)",
+      "category": "Cigarettes",
+      "name": "Mighty per stick",
       "price": 10
-    },
-    {
-      "category": "Condiments",
-      "name": "Cooking oil (sachet)",
-      "price": 12
-    },
-    {
-      "category": "Condiments",
-      "name": "Sugar (¼ kg)",
-      "price": 20
-    },
-    {
-      "category": "Cigarettes",
-      "name": "Cigarettes (per stick)",
-      "price": 8
-    },
-    {
-      "category": "Cigarettes",
-      "name": "Cigarettes (pack)",
-      "price": 150
     },
     {
       "category": "Personal care",
-      "name": "Shampoo (sachet)",
-      "price": 7
+      "name": "All Shampoo (sachet)",
+      "price": 12
     },
     {
       "category": "Personal care",
       "name": "Toothpaste (sachet)",
-      "price": 10
+      "price": 12
     },
     {
       "category": "Personal care",
-      "name": "Bath soap",
+      "name": "Safeguard (sachet)",
       "price": 25
     },
     {
       "category": "Chips",
-      "name": "Chips (small)",
+      "name": "Chips Small",
       "price": 10
     },
     {
@@ -103,73 +38,83 @@
     },
     {
       "category": "Chips",
-      "name": "Peanuts (pack)",
-      "price": 5
-    },
-    {
-      "category": "Drinks",
-      "name": "Softdrink (sakto)",
-      "price": 15
-    },
-    {
-      "category": "Drinks",
-      "name": "Bottled water (500 ml)",
-      "price": 15
-    },
-    {
-      "category": "Drinks",
-      "name": "3-in-1 coffee (sachet)",
-      "price": 8
-    },
-    {
-      "category": "Drinks",
-      "name": "Powdered juice (sachet)",
+      "name": "Mani (pack)",
       "price": 6
     },
     {
-      "category": "Canned goods",
-      "name": "Canned sardines",
-      "price": 24
+      "category": "Drinks",
+      "name": "Coke litro",
+      "price": 45
+    },
+    {
+      "category": "Drinks",
+      "name": "Coke mismo",
+      "price": 25
+    },
+    {
+      "category": "Drinks",
+      "name": "3-in-1 Coffee",
+      "price": 18
+    },
+    {
+      "category": "Drinks",
+      "name": "Tang (all flavor)",
+      "price": 25
     },
     {
       "category": "Canned goods",
-      "name": "Corned beef",
-      "price": 38
+      "name": "Youngstown Sardines (Spicy)",
+      "price": 30
+    },
+    {
+      "category": "Canned goods",
+      "name": "Youngstown Sardines (Green)",
+      "price": 28
     },
     {
       "category": "Household Cleaning",
-      "name": "Detergent (sachet)",
+      "name": "Surf (sachet)",
+      "price": 12
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Joy (small)",
+      "price": 13
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Joy (big)",
+      "price": 20
+    },
+    {
+      "category": "Others",
+      "name": "Asin",
+      "price": 13
+    },
+    {
+      "category": "Others",
+      "name": "Egg",
+      "price": 11
+    },
+    {
+      "category": "Others",
+      "name": "Lucky me (Beef and Chicken)",
+      "price": 13
+    },
+    {
+      "category": "Others",
+      "name": "Posporo",
       "price": 8
     },
     {
-      "category": "Household Cleaning",
-      "name": "Dishwashing liquid (sachet)",
-      "price": 7
+      "category": "Drinks",
+      "name": "Sting",
+      "price": 30
     },
     {
-      "category": "Household Cleaning",
-      "name": "Bleach (sachet)",
-      "price": 8
-    },
-    {
-      "category": "Others",
-      "name": "Rice (1 kg)",
-      "price": 56
-    },
-    {
-      "category": "Others",
-      "name": "Egg (each)",
-      "price": 9
-    },
-    {
-      "category": "Others",
-      "name": "Instant noodles",
-      "price": 14
-    },
-    {
-      "category": "Others",
-      "name": "Matches",
-      "price": 3
+      "category": "Biscuits",
+      "name": "Tinapay",
+      "price": 6
     }
   ]
 }
