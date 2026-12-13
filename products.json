@@ -1,68 +1,108 @@
 {
-  "updated": "2026-12-13T00:00:00Z",
+  "updated": "2026-12-13T09:19:53Z",
   "products": [
     {
-      "category": "Essentials",
-      "name": "Rice (1 kg)",
-      "price": 56
-    },
-    {
-      "category": "Essentials",
-      "name": "Sugar (¼ kg)",
-      "price": 20
-    },
-    {
-      "category": "Essentials",
-      "name": "Salt (pack)",
-      "price": 10
-    },
-    {
-      "category": "Essentials",
-      "name": "Cooking oil (sachet)",
-      "price": 12
-    },
-    {
-      "category": "Essentials",
-      "name": "Soy sauce (sachet)",
-      "price": 5
-    },
-    {
-      "category": "Essentials",
-      "name": "Egg (each)",
-      "price": 9
-    },
-    {
-      "category": "Essentials",
-      "name": "Instant noodles",
-      "price": 14
-    },
-    {
-      "category": "Essentials",
-      "name": "Canned sardines",
-      "price": 24
-    },
-    {
-      "category": "Snacks",
-      "name": "Chips (small)",
-      "price": 10
-    },
-    {
-      "category": "Snacks",
-      "name": "Crackers (pack)",
-      "price": 8
-    },
-    {
-      "category": "Snacks",
-      "name": "Chocolate bar",
-      "price": 12
-    },
-    {
-      "category": "Snacks",
+      "category": "Candy",
       "name": "Candy (each)",
       "price": 1
     },
     {
-      "category": "Snacks",
+      "category": "Candy",
+      "name": "Lollipop",
+      "price": 3
+    },
+    {
+      "category": "Candy",
+      "name": "Chocolate bar",
+      "price": 12
+    },
+    {
+      "category": "Liquor",
+      "name": "Beer (bottle)",
+      "price": 45
+    },
+    {
+      "category": "Liquor",
+      "name": "Gin (350 ml)",
+      "price": 95
+    },
+    {
+      "category": "Biscuits",
+      "name": "Crackers (pack)",
+      "price": 8
+    },
+    {
+      "category": "Biscuits",
+      "name": "Sandwich biscuit",
+      "price": 7
+    },
+    {
+      "category": "Biscuits",
+      "name": "Cookies (pack)",
+      "price": 10
+    },
+    {
+      "category": "Condiments",
+      "name": "Soy sauce (sachet)",
+      "price": 5
+    },
+    {
+      "category": "Condiments",
+      "name": "Vinegar (sachet)",
+      "price": 5
+    },
+    {
+      "category": "Condiments",
+      "name": "Salt (pack)",
+      "price": 10
+    },
+    {
+      "category": "Condiments",
+      "name": "Cooking oil (sachet)",
+      "price": 12
+    },
+    {
+      "category": "Condiments",
+      "name": "Sugar (¼ kg)",
+      "price": 20
+    },
+    {
+      "category": "Cigarettes",
+      "name": "Cigarettes (per stick)",
+      "price": 8
+    },
+    {
+      "category": "Cigarettes",
+      "name": "Cigarettes (pack)",
+      "price": 150
+    },
+    {
+      "category": "Personal care",
+      "name": "Shampoo (sachet)",
+      "price": 7
+    },
+    {
+      "category": "Personal care",
+      "name": "Toothpaste (sachet)",
+      "price": 10
+    },
+    {
+      "category": "Personal care",
+      "name": "Bath soap",
+      "price": 25
+    },
+    {
+      "category": "Chips",
+      "name": "Chips (small)",
+      "price": 10
+    },
+    {
+      "category": "Chips",
+      "name": "Chips (large)",
+      "price": 25
+    },
+    {
+      "category": "Chips",
       "name": "Peanuts (pack)",
       "price": 5
     },
@@ -87,19 +127,44 @@
       "price": 6
     },
     {
-      "category": "Others",
-      "name": "Shampoo (sachet)",
-      "price": 7
+      "category": "Canned goods",
+      "name": "Canned sardines",
+      "price": 24
     },
     {
-      "category": "Others",
+      "category": "Canned goods",
+      "name": "Corned beef",
+      "price": 38
+    },
+    {
+      "category": "Household Cleaning",
       "name": "Detergent (sachet)",
       "price": 8
     },
     {
+      "category": "Household Cleaning",
+      "name": "Dishwashing liquid (sachet)",
+      "price": 7
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Bleach (sachet)",
+      "price": 8
+    },
+    {
       "category": "Others",
-      "name": "Bath soap",
-      "price": 25
+      "name": "Rice (1 kg)",
+      "price": 56
+    },
+    {
+      "category": "Others",
+      "name": "Egg (each)",
+      "price": 9
+    },
+    {
+      "category": "Others",
+      "name": "Instant noodles",
+      "price": 14
     },
     {
       "category": "Others",
