@@ -26,7 +26,9 @@ button{cursor:pointer;touch-action:manipulation}
 .mode{border:2px solid var(--tag);background:transparent;color:var(--tag);border-radius:999px;padding:8px 14px;font-weight:600;white-space:nowrap}
 .mode.on{background:var(--tag);color:var(--taginK)}
 main{padding:14px 16px 110px}
-.grid{display:grid;gap:16px;grid-template-columns:1fr}
+.grid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.grid>section{min-width:0}
+.chips{max-width:100%}
 @media(min-width:720px){.grid{grid-template-columns:1.25fr 1fr;align-items:start}#bill{position:sticky;top:12px;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto}#bar{display:none}main{padding-bottom:40px}}
 @media(min-width:1000px){.grid{grid-template-columns:1.6fr 1fr;gap:24px}#app:not(.edit) #list{display:grid;grid-template-columns:1fr 1fr}#app:not(.edit) #list .row{border-right:1px solid var(--line)}#app:not(.edit) #list .row:nth-child(2n){border-right:0}}
 @media(min-width:1200px){body{font-size:17px}header{padding-top:24px;padding-bottom:18px}}
