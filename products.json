@@ -1,45 +1,370 @@
 {
-  "updated": "2026-12-13T16:15:05.237Z",
+  "updated": "2026-12-14T04:52:18Z",
   "products": [
     {
+      "category": "Biscuits",
+      "name": "All biscuits",
+      "price": 10
+    },
+    {
+      "category": "Biscuits",
+      "name": "Dowee Donut",
+      "price": 15
+    },
+    {
+      "category": "Biscuits",
+      "name": "Wafelo Single",
+      "price": 15
+    },
+    {
+      "category": "Biscuits",
+      "name": "Monde Mamon",
+      "price": 20
+    },
+    {
+      "category": "Biscuits",
+      "name": "Cream-O Cookies",
+      "price": 15
+    },
+    {
+      "category": "Biscuits",
+      "name": "Crossini",
+      "price": 15
+    },
+    {
+      "category": "Biscuits",
+      "name": "Fudgee bar",
+      "price": 12
+    },
+    {
+      "category": "Biscuits",
+      "name": "Lava cake",
+      "price": 12
+    },
+    {
+      "category": "Biscuits",
+      "name": "Cupcake",
+      "price": 12
+    },
+    {
+      "category": "Biscuits",
+      "name": "Cheesecake",
+      "price": 12
+    },
+    {
+      "category": "Biscuits",
+      "name": "Topps sarap",
+      "price": 12
+    },
+    {
+      "category": "Biscuits",
+      "name": "Woppie",
+      "price": 15
+    },
+    {
+      "category": "Chips",
+      "name": "V-Cut",
+      "price": 23
+    },
+    {
+      "category": "Chips",
+      "name": "Honey Butter",
+      "price": 23
+    },
+    {
+      "category": "Chips",
+      "name": "Piatos",
+      "price": 20
+    },
+    {
+      "category": "Chips",
+      "name": "Tempura (Small)",
+      "price": 15
+    },
+    {
+      "category": "Chips",
+      "name": "Loaded",
+      "price": 12
+    },
+    {
+      "category": "Chips",
+      "name": "Jumpee",
+      "price": 12
+    },
+    {
+      "category": "Chips",
+      "name": "All chichirya",
+      "price": 10
+    },
+    {
+      "category": "Chips",
+      "name": "Cornik",
+      "price": 7
+    },
+    {
+      "category": "Chips",
+      "name": "Small chips",
+      "price": 3
+    },
+    {
+      "category": "Chips",
+      "name": "Small chips (1 pack)",
+      "price": 30
+    },
+    {
+      "category": "Chips",
+      "name": "AJ Macaroni",
+      "price": 25
+    },
+    {
+      "category": "Chips",
+      "name": "Bitukang Manok",
+      "price": 25
+    },
+    {
+      "category": "Chips",
+      "name": "AJ Fish Cracker",
+      "price": 25
+    },
+    {
       "category": "Candy",
-      "name": "Candy (4 pieces)",
+      "name": "Candy (3 pieces)",
       "price": 5
     },
     {
+      "category": "Candy",
+      "name": "Lollipop (small: 3 pieces)",
+      "price": 5
+    },
+    {
+      "category": "Candy",
+      "name": "Lollipop (big)",
+      "price": 5
+    },
+    {
+      "category": "Candy",
+      "name": "Stick-O (3 pieces)",
+      "price": 5
+    },
+    {
+      "category": "Candy",
+      "name": "All gummies",
+      "price": 5
+    },
+    {
+      "category": "Noodles",
+      "name": "Pancit Canton (all flavors)",
+      "price": 18
+    },
+    {
+      "category": "Noodles",
+      "name": "Lucky Me (Beef/Chicken)",
+      "price": 12
+    },
+    {
+      "category": "Noodles",
+      "name": "Nissin Ramen (all flavors)",
+      "price": 18
+    },
+    {
+      "category": "Noodles",
+      "name": "Cup noodles",
+      "price": 28
+    },
+    {
+      "category": "Noodles",
+      "name": "Cup noodles (Spicy)",
+      "price": 30
+    },
+    {
       "category": "Cigarettes",
-      "name": "Mighty per stick",
+      "name": "Mighty (1 pack)",
+      "price": 200
+    },
+    {
+      "category": "Cigarettes",
+      "name": "Mighty (Half pack)",
+      "price": 100
+    },
+    {
+      "category": "Cigarettes",
+      "name": "Mighty (per stick)",
       "price": 10
     },
     {
-      "category": "Personal care",
-      "name": "All Shampoo (sachet)",
+      "category": "Cigarettes",
+      "name": "Malboro (1 pack)",
+      "price": 240
+    },
+    {
+      "category": "Cigarettes",
+      "name": "Malboro (Half pack)",
+      "price": 120
+    },
+    {
+      "category": "Cigarettes",
+      "name": "Malboro (per stick)",
       "price": 12
     },
     {
-      "category": "Personal care",
-      "name": "Toothpaste (sachet)",
-      "price": 12
+      "category": "Cigarettes",
+      "name": "Chesterfield (1 pack)",
+      "price": 160
     },
     {
-      "category": "Personal care",
-      "name": "Safeguard (sachet)",
-      "price": 25
+      "category": "Cigarettes",
+      "name": "Chesterfield (Half pack)",
+      "price": 80
     },
     {
-      "category": "Chips",
-      "name": "Chips Small",
-      "price": 10
+      "category": "Cigarettes",
+      "name": "Chesterfield (per stick)",
+      "price": 8
     },
     {
-      "category": "Chips",
-      "name": "Chips (large)",
-      "price": 25
+      "category": "Cigarettes",
+      "name": "Malboro Red touch (per stick)",
+      "price": 8
     },
     {
-      "category": "Chips",
-      "name": "Mani (pack)",
-      "price": 6
+      "category": "Canned goods",
+      "name": "Argentina Cornbeef 150g",
+      "price": 40
+    },
+    {
+      "category": "Canned goods",
+      "name": "Argentina Cornbeef 170g",
+      "price": 45
+    },
+    {
+      "category": "Canned goods",
+      "name": "Argentina Meatloaf 170g",
+      "price": 40
+    },
+    {
+      "category": "Canned goods",
+      "name": "Argentina Meatloaf 150g",
+      "price": 35
+    },
+    {
+      "category": "Canned goods",
+      "name": "Argentina Meatloaf Tocino",
+      "price": 45
+    },
+    {
+      "category": "Canned goods",
+      "name": "Century Tuna (spicy)",
+      "price": 55
+    },
+    {
+      "category": "Canned goods",
+      "name": "Century Tuna",
+      "price": 50
+    },
+    {
+      "category": "Canned goods",
+      "name": "Young's town Cornbeef",
+      "price": 40
+    },
+    {
+      "category": "Canned goods",
+      "name": "Young's town Sardines",
+      "price": 30
+    },
+    {
+      "category": "Canned goods",
+      "name": "Young's town Sardines (Spicy)",
+      "price": 30
+    },
+    {
+      "category": "Canned goods",
+      "name": "Fresca Tuna (All flavor)",
+      "price": 35
+    },
+    {
+      "category": "Canned goods",
+      "name": "555 Sardines",
+      "price": 32
+    },
+    {
+      "category": "Canned goods",
+      "name": "555 Tuna",
+      "price": 35
+    },
+    {
+      "category": "Canned goods",
+      "name": "555 Squid",
+      "price": 50
+    },
+    {
+      "category": "Canned goods",
+      "name": "555 Squid spicy",
+      "price": 55
+    },
+    {
+      "category": "Canned goods",
+      "name": "Pure Foods Corned Beef 150g",
+      "price": 95
+    },
+    {
+      "category": "Canned goods",
+      "name": "Pure Foods Corned Beef Big",
+      "price": 115
+    },
+    {
+      "category": "Canned goods",
+      "name": "Wow Ulam",
+      "price": 30
+    },
+    {
+      "category": "Canned goods",
+      "name": "Angel Evaporated milk",
+      "price": 40
+    },
+    {
+      "category": "Canned goods",
+      "name": "Angel Condensed milk",
+      "price": 60
+    },
+    {
+      "category": "Liquor",
+      "name": "Gin 4*4",
+      "price": 175
+    },
+    {
+      "category": "Liquor",
+      "name": "Gin Bilog",
+      "price": 90
+    },
+    {
+      "category": "Liquor",
+      "name": "Empelight",
+      "price": 170
+    },
+    {
+      "category": "Liquor",
+      "name": "Empelight Litro",
+      "price": 200
+    },
+    {
+      "category": "Liquor",
+      "name": "Red Horse Stallion",
+      "price": 54
+    },
+    {
+      "category": "Liquor",
+      "name": "Red Horse 500ml",
+      "price": 68
+    },
+    {
+      "category": "Liquor",
+      "name": "Bugnay",
+      "price": 150
+    },
+    {
+      "category": "Drinks",
+      "name": "Coke 1.75",
+      "price": 80
     },
     {
       "category": "Drinks",
@@ -53,68 +378,533 @@
     },
     {
       "category": "Drinks",
-      "name": "3-in-1 Coffee",
-      "price": 18
-    },
-    {
-      "category": "Drinks",
-      "name": "Tang (all flavor)",
-      "price": 25
-    },
-    {
-      "category": "Canned goods",
-      "name": "Youngstown Sardines (Spicy)",
-      "price": 30
-    },
-    {
-      "category": "Canned goods",
-      "name": "Youngstown Sardines (Green)",
-      "price": 28
-    },
-    {
-      "category": "Household Cleaning",
-      "name": "Surf (sachet)",
+      "name": "Coke 8oz",
       "price": 12
     },
     {
-      "category": "Household Cleaning",
-      "name": "Joy (small)",
-      "price": 13
-    },
-    {
-      "category": "Household Cleaning",
-      "name": "Joy (big)",
+      "category": "Drinks",
+      "name": "Mountain Dew",
       "price": 20
     },
     {
-      "category": "Others",
-      "name": "Asin",
+      "category": "Drinks",
+      "name": "Mountain Dew plastic bottle",
+      "price": 25
+    },
+    {
+      "category": "Drinks",
+      "name": "Healthy",
       "price": 13
-    },
-    {
-      "category": "Others",
-      "name": "Egg",
-      "price": 11
-    },
-    {
-      "category": "Others",
-      "name": "Lucky me (Beef and Chicken)",
-      "price": 13
-    },
-    {
-      "category": "Others",
-      "name": "Posporo",
-      "price": 8
     },
     {
       "category": "Drinks",
       "name": "Sting",
+      "price": 20
+    },
+    {
+      "category": "Drinks",
+      "name": "Sting plastic bottle",
       "price": 30
     },
     {
-      "category": "Biscuits",
-      "name": "Tinapay",
-      "price": 6
+      "category": "Drinks",
+      "name": "C2 small",
+      "price": 18
+    },
+    {
+      "category": "Drinks",
+      "name": "Bottled water small",
+      "price": 15
+    },
+    {
+      "category": "Drinks",
+      "name": "Bottled water medium",
+      "price": 20
+    },
+    {
+      "category": "Drinks",
+      "name": "Duchmill small",
+      "price": 20
+    },
+    {
+      "category": "Drinks",
+      "name": "Duchmill Big",
+      "price": 28
+    },
+    {
+      "category": "Drinks",
+      "name": "Chuckie small",
+      "price": 20
+    },
+    {
+      "category": "Drinks",
+      "name": "Chuckie big",
+      "price": 28
+    },
+    {
+      "category": "Drinks",
+      "name": "Pocari 350ml",
+      "price": 60
+    },
+    {
+      "category": "Drinks",
+      "name": "Snappy",
+      "price": 15
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Tang (all flavor)",
+      "price": 25
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Nestea",
+      "price": 25
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Bear brand",
+      "price": 15
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Milo",
+      "price": 12
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Energen (all flavor)",
+      "price": 12
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "3in1 Coffee (all)",
+      "price": 18
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Nescafe Classic 40g",
+      "price": 60
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Nescafe Classic small",
+      "price": 35
+    },
+    {
+      "category": "Powdered drinks",
+      "name": "Coffee Mate",
+      "price": 60
+    },
+    {
+      "category": "Condiments",
+      "name": "Ginisa Mix small",
+      "price": 7
+    },
+    {
+      "category": "Condiments",
+      "name": "Ginisa Mix big",
+      "price": 18
+    },
+    {
+      "category": "Condiments",
+      "name": "Magic Sarap",
+      "price": 7
+    },
+    {
+      "category": "Condiments",
+      "name": "Knorr cubes (all)",
+      "price": 7
+    },
+    {
+      "category": "Condiments",
+      "name": "Oyster sauce 30g",
+      "price": 12
+    },
+    {
+      "category": "Condiments",
+      "name": "Oyster sauce 70g",
+      "price": 20
+    },
+    {
+      "category": "Condiments",
+      "name": "Sinigang",
+      "price": 20
+    },
+    {
+      "category": "Condiments",
+      "name": "Soy Sauce (sachet)",
+      "price": 18
+    },
+    {
+      "category": "Condiments",
+      "name": "Soy Sauce bottled",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "White Vinegar (sachet)",
+      "price": 18
+    },
+    {
+      "category": "Condiments",
+      "name": "White Vinegar bottled",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "Patis (sachet)",
+      "price": 18
+    },
+    {
+      "category": "Condiments",
+      "name": "Patis bottled",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "Smart Oil",
+      "price": 40
+    },
+    {
+      "category": "Condiments",
+      "name": "Mang Tomas",
+      "price": 45
+    },
+    {
+      "category": "Condiments",
+      "name": "Mang Tomas Siga",
+      "price": 48
+    },
+    {
+      "category": "Condiments",
+      "name": "Catsup",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "Bagoong 700ml",
+      "price": 60
+    },
+    {
+      "category": "Condiments",
+      "name": "Bagoong Small",
+      "price": 30
+    },
+    {
+      "category": "Condiments",
+      "name": "Coco Mama",
+      "price": 40
+    },
+    {
+      "category": "Condiments",
+      "name": "Betsin 11g",
+      "price": 7
+    },
+    {
+      "category": "Condiments",
+      "name": "Betsin 24g",
+      "price": 12
+    },
+    {
+      "category": "Condiments",
+      "name": "Betsin big",
+      "price": 20
+    },
+    {
+      "category": "Condiments",
+      "name": "Suka iloco small",
+      "price": 20
+    },
+    {
+      "category": "Condiments",
+      "name": "Paminta (3 pieces)",
+      "price": 5
+    },
+    {
+      "category": "Condiments",
+      "name": "Mayonnaise 72ml",
+      "price": 40
+    },
+    {
+      "category": "Condiments",
+      "name": "White Sugar ¼",
+      "price": 30
+    },
+    {
+      "category": "Condiments",
+      "name": "White Sugar ½",
+      "price": 50
+    },
+    {
+      "category": "Condiments",
+      "name": "White Sugar 1klg",
+      "price": 100
+    },
+    {
+      "category": "Condiments",
+      "name": "Brown Sugar ¼",
+      "price": 28
+    },
+    {
+      "category": "Condiments",
+      "name": "Ocean Delight small",
+      "price": 27
+    },
+    {
+      "category": "Condiments",
+      "name": "Ocean Delight big",
+      "price": 55
+    },
+    {
+      "category": "Condiments",
+      "name": "Nestle Cream",
+      "price": 75
+    },
+    {
+      "category": "Condiments",
+      "name": "Star Margarin",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "Crispy Fry",
+      "price": 30
+    },
+    {
+      "category": "Condiments",
+      "name": "Tomato sauce",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "Tomato paste",
+      "price": 35
+    },
+    {
+      "category": "Condiments",
+      "name": "Asin",
+      "price": 10
+    },
+    {
+      "category": "Condiments",
+      "name": "Bawang/Garlic",
+      "price": 10
+    },
+    {
+      "category": "Condiments",
+      "name": "Sibuyas/Onion",
+      "price": 10
+    },
+    {
+      "category": "Condiments",
+      "name": "Laya",
+      "price": 10
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "All shampoo",
+      "price": 10
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Keratin Gold",
+      "price": 12
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Cream Silk Conditioner",
+      "price": 12
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Colgate (sachet)",
+      "price": 12
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Silka (sachet)",
+      "price": 30
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Safeguard (sachet)",
+      "price": 20
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Bioderm",
+      "price": 25
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Downy (all)",
+      "price": 12
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Joy small",
+      "price": 0
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Joy Big",
+      "price": 0
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Calla Powder",
+      "price": 18
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Calla Bar",
+      "price": 16
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Champion powder",
+      "price": 20
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Champion bar",
+      "price": 16
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Ariel powder",
+      "price": 20
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Ariel bar",
+      "price": 18
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Tide powder",
+      "price": 20
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Tide bar",
+      "price": 18
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Surf powder",
+      "price": 12
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Surf bar",
+      "price": 16
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Speed bar",
+      "price": 16
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Breeze bar",
+      "price": 18
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Smart paste small",
+      "price": 35
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Smart paste big",
+      "price": 55
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Zonrox White small",
+      "price": 45
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Zonrox White Big",
+      "price": 60
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Zonrox Colored Big",
+      "price": 75
+    },
+    {
+      "category": "Household Cleaning",
+      "name": "Zonrox Colored small",
+      "price": 55
+    },
+    {
+      "category": "Personal care",
+      "name": "Rexona all (sachet)",
+      "price": 10
+    },
+    {
+      "category": "Personal care",
+      "name": "Gillet blade",
+      "price": 10
+    },
+    {
+      "category": "Personal care",
+      "name": "Sister Regular Napkin",
+      "price": 8
+    },
+    {
+      "category": "Personal care",
+      "name": "Sister Overnight",
+      "price": 10
+    },
+    {
+      "category": "Personal care",
+      "name": "Modes",
+      "price": 10
+    },
+    {
+      "category": "Personal care",
+      "name": "Charmee",
+      "price": 10
+    },
+    {
+      "category": "Personal care",
+      "name": "Razor blade",
+      "price": 0
+    },
+    {
+      "category": "Others",
+      "name": "Posporo/Match",
+      "price": 5
+    },
+    {
+      "category": "Others",
+      "name": "Lighter",
+      "price": 20
+    },
+    {
+      "category": "Others",
+      "name": "Battery (AAA)",
+      "price": 20
+    },
+    {
+      "category": "Others",
+      "name": "Battery (AA)",
+      "price": 30
+    },
+    {
+      "category": "Others",
+      "name": "Candle small",
+      "price": 15
+    },
+    {
+      "category": "Others",
+      "name": "Candle big",
+      "price": 30
     }
   ]
 }
