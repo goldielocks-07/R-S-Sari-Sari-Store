@@ -172,4 +172,68 @@ function renderList(){
   $("#pager").innerHTML=pages>1?`<button data-a="prev"${page===0?" disabled":""}>Back</button><span>Page ${page+1} of ${pages}</span><button data-a="next"${page===pages-1?" disabled":""}>Next</button>`:"";
   $("#list").innerHTML=items.length?items.map(p=>edit
     ?`<div class="row" data-id="${p.id}"><input class="nm" data-f="name" value="${esc(p.name)}" aria-label="Item name"><span class="pe">₱<input type="number" data-f="price" step="0.25" min="0" inputmode="decimal" value="${p.price}" aria-label="Price"></span><button class="del" data-a="del">Delete</button></div>`
-    :`<button class="row item" data-a="add" data-id="${p.id}"><span class="n">${esc(
+    :`<button class="row item" data-a="add" data-id="${p.id}"><span class="n">${esc(p.name)}<small>${p.cat}</small></span><span class="price">${money(p.price)}</span><span class="plus" aria-hidden="true">+</span></button>`
+  ).join(""):`<p class="empty">No items found. Try another category or search.</p>`;
+}
+function renderBill(){
+  const lines=Object.keys(cart).map(id=>({p:find(id),n:cart[id]})).filter(l=>l.p);
+  cart=Object.fromEntries(lines.map(l=>[l.p.id,l.n]));
+  total=Math.round(lines.reduce((s,l)=>s+l.p.price*l.n,0)*100)/100;
+  $("#lines").innerHTML=lines.length?lines.map(l=>`<div class="line" data-id="${l.p.id}"><span class="n">${esc(l.p.name)}<small>${money(l.p.price)} each</small></span><span class="qty"><button data-a="dec" aria-label="Remove one">−</button><b>${l.n}</b><button data-a="inc" aria-label="Add one">+</button></span><span class="amt">${money(l.p.price*l.n)}</span></div>`).join(""):`<p class="empty">No items yet. Tap an item on the list to add it.</p>`;
+  const count=lines.reduce((s,l)=>s+l.n,0);
+  $("#total").textContent=money(total);$("#btotal").textContent=money(total);
+  $("#bcount").textContent=count?count+(count===1?" item":" items")+" · View bill":"No items yet";
+  const nice=[50,100,200,500,1000].filter(v=>v>=total).slice(0,3);
+  $("#quick").innerHTML=(total>0?`<button data-cash="${total}">Exact</button>`:"")+nice.map(v=>`<button data-cash="${v}">₱${v}</button>`).join("");
+  updateChange();
+}
+function updateChange(){
+  const v=$("#cash").value,box=$("#change");
+  if(v===""||isNaN(+v)||total===0){box.className="change";box.innerHTML="<span>Change</span><b>—</b>";return}
+  const d=Math.round((+v-total)*100)/100;
+  box.className="change "+(d>=0?"ok":"short");
+  box.innerHTML=d>=0?`<span>Change</span><b>${money(d)}</b>`:`<span>Short by</span><b>${money(-d)}</b>`;
+}
+function disarm(){armed=null;document.querySelectorAll(".arm").forEach(b=>{b.classList.remove("arm");b.textContent=b.dataset.t})}
+function arm(b,label){if(armed===b)return true;disarm();armed=b;b.dataset.t=b.textContent;b.textContent=label;b.classList.add("arm");return false}
+
+document.addEventListener("click",e=>{
+  const cash=e.target.closest("[data-cash]");
+  if(cash){$("#cash").value=cash.dataset.cash;updateChange();return}
+  const b=e.target.closest("[data-a]");
+  if(!b){disarm();return}
+  const a=b.dataset.a,row=b.closest("[data-id]"),id=row&&row.dataset.id;
+  if(a==="add"){cart[id]=(cart[id]||0)+1;renderBill()}
+  else if(a==="inc"){cart[id]++;renderBill()}
+  else if(a==="dec"){if(--cart[id]<=0)delete cart[id];renderBill()}
+  else if(a==="cat"){cat=b.dataset.c;page=0;renderChips();renderList()}
+  else if(a==="prev"){page--;renderList()}
+  else if(a==="next"){page++;renderList()}
+  else if(a==="mode"){edit=!edit;disarm();b.textContent=edit?"Done":"Edit prices";b.classList.toggle("on",edit);$("#app").classList.toggle("edit",edit);renderList()}
+  else if(a==="del"){if(arm(b,"Sure?")){products=products.filter(p=>p.id!==id);delete cart[id];armed=null;save();renderList();renderBill()}}
+  else if(a==="copy"){copyJSON()}
+  else if(a==="dl"){downloadJSON()}
+  else if(a==="discard"){if(arm(b,"Tap again to discard")){armed=null;try{localStorage.removeItem(KEY)}catch(e){}cart={};$("#exp").classList.remove("show");init()}}
+  else if(a==="clear"){cart={};$("#cash").value="";disarm();renderBill()}
+  else if(a==="tobill"){$("#bill").scrollIntoView({behavior:"smooth"})}
+});
+$("#list").addEventListener("change",e=>{
+  const row=e.target.closest("[data-id]"),p=row&&find(row.dataset.id),f=e.target.dataset.f;
+  if(!p||!f)return;
+  if(f==="price"){const v=parseFloat(e.target.value);if(isNaN(v)||v<0){e.target.value=p.price;return}p.price=v}
+  else{const t=e.target.value.trim();if(!t){e.target.value=p.name;return}p.name=t}
+  save();renderBill();
+});
+$("#add").addEventListener("submit",e=>{
+  e.preventDefault();
+  const name=$("#aname").value.trim(),price=parseFloat($("#aprice").value);
+  if(!name||isNaN(price)||price<0)return;
+  products.push({id:"p"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),cat:$("#acat").value,name,price});
+  save();$("#aname").value="";$("#aprice").value="";renderList();$("#aname").focus();
+});
+$("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();page=0;renderList()});
+$("#cash").addEventListener("input",updateChange);
+init();
+</script>
+</body>
+</html>
