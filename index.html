@@ -128,8 +128,8 @@ h2{margin:0;padding:12px 14px;font-size:1.05rem;border-bottom:1px solid var(--li
 </div></main>
 <button id="bar" data-a="tobill"><span id="bcount">No items yet</span><span id="btotal">₱0.00</span></button>
 <script>
-const KEY="tindahan-draft-v2",CATS=["Candy", "Liquor", "Biscuits", "Condiments", "Cigarettes", "Personal care", "Chips", "Drinks", "Canned goods", "Household Cleaning", "Others"];
-const SEED=[["Candy", "Candy (each)", 1], ["Candy", "Lollipop", 3], ["Candy", "Chocolate bar", 12], ["Liquor", "Beer (bottle)", 45], ["Liquor", "Gin (350 ml)", 95], ["Biscuits", "Crackers (pack)", 8], ["Biscuits", "Sandwich biscuit", 7], ["Biscuits", "Cookies (pack)", 10], ["Condiments", "Soy sauce (sachet)", 5], ["Condiments", "Vinegar (sachet)", 5], ["Condiments", "Salt (pack)", 10], ["Condiments", "Cooking oil (sachet)", 12], ["Condiments", "Sugar (¼ kg)", 20], ["Cigarettes", "Cigarettes (per stick)", 8], ["Cigarettes", "Cigarettes (pack)", 150], ["Personal care", "Shampoo (sachet)", 7], ["Personal care", "Toothpaste (sachet)", 10], ["Personal care", "Bath soap", 25], ["Chips", "Chips (small)", 10], ["Chips", "Chips (large)", 25], ["Chips", "Peanuts (pack)", 5], ["Drinks", "Softdrink (sakto)", 15], ["Drinks", "Bottled water (500 ml)", 15], ["Drinks", "3-in-1 coffee (sachet)", 8], ["Drinks", "Powdered juice (sachet)", 6], ["Canned goods", "Canned sardines", 24], ["Canned goods", "Corned beef", 38], ["Household Cleaning", "Detergent (sachet)", 8], ["Household Cleaning", "Dishwashing liquid (sachet)", 7], ["Household Cleaning", "Bleach (sachet)", 8], ["Others", "Rice (1 kg)", 56], ["Others", "Egg (each)", 9], ["Others", "Instant noodles", 14], ["Others", "Matches", 3]];
+const KEY="tindahan-draft-v2",CATS=["Biscuits", "Chips", "Candy", "Noodles", "Cigarettes", "Canned goods", "Liquor", "Drinks", "Powdered drinks", "Condiments", "Household Cleaning", "Personal care", "Others"];
+const SEED=[["Biscuits","All biscuits",10],["Biscuits","Dowee Donut",15],["Biscuits","Wafelo Single",15],["Biscuits","Monde Mamon",20],["Biscuits","Cream-O Cookies",15],["Biscuits","Crossini",15],["Biscuits","Fudgee bar",12],["Biscuits","Lava cake",12],["Biscuits","Cupcake",12],["Biscuits","Cheesecake",12],["Biscuits","Topps sarap",12],["Biscuits","Woppie",15],["Chips","V-Cut",23],["Chips","Honey Butter",23],["Chips","Piatos",20],["Chips","Tempura (Small)",15],["Chips","Loaded",12],["Chips","Jumpee",12],["Chips","All chichirya",10],["Chips","Cornik",7],["Chips","Small chips",3],["Chips","Small chips (1 pack)",30],["Chips","AJ Macaroni",25],["Chips","Bitukang Manok",25],["Chips","AJ Fish Cracker",25],["Candy","Candy (3 pieces)",5],["Candy","Lollipop (small: 3 pieces)",5],["Candy","Lollipop (big)",5],["Candy","Stick-O (3 pieces)",5],["Candy","All gummies",5],["Noodles","Pancit Canton (all flavors)",18],["Noodles","Lucky Me (Beef/Chicken)",12],["Noodles","Nissin Ramen (all flavors)",18],["Noodles","Cup noodles",28],["Noodles","Cup noodles (Spicy)",30],["Cigarettes","Mighty (1 pack)",200],["Cigarettes","Mighty (Half pack)",100],["Cigarettes","Mighty (per stick)",10],["Cigarettes","Malboro (1 pack)",240],["Cigarettes","Malboro (Half pack)",120],["Cigarettes","Malboro (per stick)",12],["Cigarettes","Chesterfield (1 pack)",160],["Cigarettes","Chesterfield (Half pack)",80],["Cigarettes","Chesterfield (per stick)",8],["Cigarettes","Malboro Red touch (per stick)",8],["Canned goods","Argentina Cornbeef 150g",40],["Canned goods","Argentina Cornbeef 170g",45],["Canned goods","Argentina Meatloaf 170g",40],["Canned goods","Argentina Meatloaf 150g",35],["Canned goods","Argentina Meatloaf Tocino",45],["Canned goods","Century Tuna (spicy)",55],["Canned goods","Century Tuna",50],["Canned goods","Young's town Cornbeef",40],["Canned goods","Young's town Sardines",30],["Canned goods","Young's town Sardines (Spicy)",30],["Canned goods","Fresca Tuna (All flavor)",35],["Canned goods","555 Sardines",32],["Canned goods","555 Tuna",35],["Canned goods","555 Squid",50],["Canned goods","555 Squid spicy",55],["Canned goods","Pure Foods Corned Beef 150g",95],["Canned goods","Pure Foods Corned Beef Big",115],["Canned goods","Wow Ulam",30],["Canned goods","Angel Evaporated milk",40],["Canned goods","Angel Condensed milk",60],["Liquor","Gin 4*4",175],["Liquor","Gin Bilog",90],["Liquor","Empelight",170],["Liquor","Empelight Litro",200],["Liquor","Red Horse Stallion",54],["Liquor","Red Horse 500ml",68],["Liquor","Bugnay",150],["Drinks","Coke 1.75",80],["Drinks","Coke litro",45],["Drinks","Coke mismo",25],["Drinks","Coke 8oz",12],["Drinks","Mountain Dew",20],["Drinks","Mountain Dew plastic bottle",25],["Drinks","Healthy",13],["Drinks","Sting",20],["Drinks","Sting plastic bottle",30],["Drinks","C2 small",18],["Drinks","Bottled water small",15],["Drinks","Bottled water medium",20],["Drinks","Duchmill small",20],["Drinks","Duchmill Big",28],["Drinks","Chuckie small",20],["Drinks","Chuckie big",28],["Drinks","Pocari 350ml",60],["Drinks","Snappy",15],["Powdered drinks","Tang (all flavor)",25],["Powdered drinks","Nestea",25],["Powdered drinks","Bear brand",15],["Powdered drinks","Milo",12],["Powdered drinks","Energen (all flavor)",12],["Powdered drinks","3in1 Coffee (all)",18],["Powdered drinks","Nescafe Classic 40g",60],["Powdered drinks","Nescafe Classic small",35],["Powdered drinks","Coffee Mate",60],["Condiments","Ginisa Mix small",7],["Condiments","Ginisa Mix big",18],["Condiments","Magic Sarap",7],["Condiments","Knorr cubes (all)",7],["Condiments","Oyster sauce 30g",12],["Condiments","Oyster sauce 70g",20],["Condiments","Sinigang",20],["Condiments","Soy Sauce (sachet)",18],["Condiments","Soy Sauce bottled",35],["Condiments","White Vinegar (sachet)",18],["Condiments","White Vinegar bottled",35],["Condiments","Patis (sachet)",18],["Condiments","Patis bottled",35],["Condiments","Smart Oil",40],["Condiments","Mang Tomas",45],["Condiments","Mang Tomas Siga",48],["Condiments","Catsup",35],["Condiments","Bagoong 700ml",60],["Condiments","Bagoong Small",30],["Condiments","Coco Mama",40],["Condiments","Betsin 11g",7],["Condiments","Betsin 24g",12],["Condiments","Betsin big",20],["Condiments","Suka iloco small",20],["Condiments","Paminta (3 pieces)",5],["Condiments","Mayonnaise 72ml",40],["Condiments","White Sugar ¼",30],["Condiments","White Sugar ½",50],["Condiments","White Sugar 1klg",100],["Condiments","Brown Sugar ¼",28],["Condiments","Ocean Delight small",27],["Condiments","Ocean Delight big",55],["Condiments","Nestle Cream",75],["Condiments","Star Margarin",35],["Condiments","Crispy Fry",30],["Condiments","Tomato sauce",35],["Condiments","Tomato paste",35],["Condiments","Asin",10],["Condiments","Bawang/Garlic",10],["Condiments","Sibuyas/Onion",10],["Condiments","Laya",10],["Household Cleaning","All shampoo",10],["Household Cleaning","Keratin Gold",12],["Household Cleaning","Cream Silk Conditioner",12],["Household Cleaning","Colgate (sachet)",12],["Household Cleaning","Silka (sachet)",30],["Household Cleaning","Safeguard (sachet)",20],["Household Cleaning","Bioderm",25],["Household Cleaning","Downy (all)",12],["Household Cleaning","Joy small",0],["Household Cleaning","Joy Big",0],["Household Cleaning","Calla Powder",18],["Household Cleaning","Calla Bar",16],["Household Cleaning","Champion powder",20],["Household Cleaning","Champion bar",16],["Household Cleaning","Ariel powder",20],["Household Cleaning","Ariel bar",18],["Household Cleaning","Tide powder",20],["Household Cleaning","Tide bar",18],["Household Cleaning","Surf powder",12],["Household Cleaning","Surf bar",16],["Household Cleaning","Speed bar",16],["Household Cleaning","Breeze bar",18],["Household Cleaning","Smart paste small",35],["Household Cleaning","Smart paste big",55],["Household Cleaning","Zonrox White small",45],["Household Cleaning","Zonrox White Big",60],["Household Cleaning","Zonrox Colored Big",75],["Household Cleaning","Zonrox Colored small",55],["Personal care","Rexona all (sachet)",10],["Personal care","Gillet blade",10],["Personal care","Sister Regular Napkin",8],["Personal care","Sister Overnight",10],["Personal care","Modes",10],["Personal care","Charmee",10],["Personal care","Razor blade",0],["Others","Posporo/Match",5],["Others","Lighter",20],["Others","Battery (AAA)",20],["Others","Battery (AA)",30],["Others","Candle small",15],["Others","Candle big",30]];
 let products=[],base="",hasDraft=false,fromFile=true,cart={},cat="All",q="",edit=false,armed=null,total=0;
 let page=0;const PER=5;
 const toItems=l=>l.map((p,i)=>({id:"p"+i,cat:p.category,name:String(p.name),price:Number(p.price)||0}));
@@ -172,68 +172,4 @@ function renderList(){
   $("#pager").innerHTML=pages>1?`<button data-a="prev"${page===0?" disabled":""}>Back</button><span>Page ${page+1} of ${pages}</span><button data-a="next"${page===pages-1?" disabled":""}>Next</button>`:"";
   $("#list").innerHTML=items.length?items.map(p=>edit
     ?`<div class="row" data-id="${p.id}"><input class="nm" data-f="name" value="${esc(p.name)}" aria-label="Item name"><span class="pe">₱<input type="number" data-f="price" step="0.25" min="0" inputmode="decimal" value="${p.price}" aria-label="Price"></span><button class="del" data-a="del">Delete</button></div>`
-    :`<button class="row item" data-a="add" data-id="${p.id}"><span class="n">${esc(p.name)}<small>${p.cat}</small></span><span class="price">${money(p.price)}</span><span class="plus" aria-hidden="true">+</span></button>`
-  ).join(""):`<p class="empty">No items found. Try another category or search.</p>`;
-}
-function renderBill(){
-  const lines=Object.keys(cart).map(id=>({p:find(id),n:cart[id]})).filter(l=>l.p);
-  cart=Object.fromEntries(lines.map(l=>[l.p.id,l.n]));
-  total=Math.round(lines.reduce((s,l)=>s+l.p.price*l.n,0)*100)/100;
-  $("#lines").innerHTML=lines.length?lines.map(l=>`<div class="line" data-id="${l.p.id}"><span class="n">${esc(l.p.name)}<small>${money(l.p.price)} each</small></span><span class="qty"><button data-a="dec" aria-label="Remove one">−</button><b>${l.n}</b><button data-a="inc" aria-label="Add one">+</button></span><span class="amt">${money(l.p.price*l.n)}</span></div>`).join(""):`<p class="empty">No items yet. Tap an item on the list to add it.</p>`;
-  const count=lines.reduce((s,l)=>s+l.n,0);
-  $("#total").textContent=money(total);$("#btotal").textContent=money(total);
-  $("#bcount").textContent=count?count+(count===1?" item":" items")+" · View bill":"No items yet";
-  const nice=[50,100,200,500,1000].filter(v=>v>=total).slice(0,3);
-  $("#quick").innerHTML=(total>0?`<button data-cash="${total}">Exact</button>`:"")+nice.map(v=>`<button data-cash="${v}">₱${v}</button>`).join("");
-  updateChange();
-}
-function updateChange(){
-  const v=$("#cash").value,box=$("#change");
-  if(v===""||isNaN(+v)||total===0){box.className="change";box.innerHTML="<span>Change</span><b>—</b>";return}
-  const d=Math.round((+v-total)*100)/100;
-  box.className="change "+(d>=0?"ok":"short");
-  box.innerHTML=d>=0?`<span>Change</span><b>${money(d)}</b>`:`<span>Short by</span><b>${money(-d)}</b>`;
-}
-function disarm(){armed=null;document.querySelectorAll(".arm").forEach(b=>{b.classList.remove("arm");b.textContent=b.dataset.t})}
-function arm(b,label){if(armed===b)return true;disarm();armed=b;b.dataset.t=b.textContent;b.textContent=label;b.classList.add("arm");return false}
-
-document.addEventListener("click",e=>{
-  const cash=e.target.closest("[data-cash]");
-  if(cash){$("#cash").value=cash.dataset.cash;updateChange();return}
-  const b=e.target.closest("[data-a]");
-  if(!b){disarm();return}
-  const a=b.dataset.a,row=b.closest("[data-id]"),id=row&&row.dataset.id;
-  if(a==="add"){cart[id]=(cart[id]||0)+1;renderBill()}
-  else if(a==="inc"){cart[id]++;renderBill()}
-  else if(a==="dec"){if(--cart[id]<=0)delete cart[id];renderBill()}
-  else if(a==="cat"){cat=b.dataset.c;page=0;renderChips();renderList()}
-  else if(a==="prev"){page--;renderList()}
-  else if(a==="next"){page++;renderList()}
-  else if(a==="mode"){edit=!edit;disarm();b.textContent=edit?"Done":"Edit prices";b.classList.toggle("on",edit);$("#app").classList.toggle("edit",edit);renderList()}
-  else if(a==="del"){if(arm(b,"Sure?")){products=products.filter(p=>p.id!==id);delete cart[id];armed=null;save();renderList();renderBill()}}
-  else if(a==="copy"){copyJSON()}
-  else if(a==="dl"){downloadJSON()}
-  else if(a==="discard"){if(arm(b,"Tap again to discard")){armed=null;try{localStorage.removeItem(KEY)}catch(e){}cart={};$("#exp").classList.remove("show");init()}}
-  else if(a==="clear"){cart={};$("#cash").value="";disarm();renderBill()}
-  else if(a==="tobill"){$("#bill").scrollIntoView({behavior:"smooth"})}
-});
-$("#list").addEventListener("change",e=>{
-  const row=e.target.closest("[data-id]"),p=row&&find(row.dataset.id),f=e.target.dataset.f;
-  if(!p||!f)return;
-  if(f==="price"){const v=parseFloat(e.target.value);if(isNaN(v)||v<0){e.target.value=p.price;return}p.price=v}
-  else{const t=e.target.value.trim();if(!t){e.target.value=p.name;return}p.name=t}
-  save();renderBill();
-});
-$("#add").addEventListener("submit",e=>{
-  e.preventDefault();
-  const name=$("#aname").value.trim(),price=parseFloat($("#aprice").value);
-  if(!name||isNaN(price)||price<0)return;
-  products.push({id:"p"+Date.now().toString(36)+Math.random().toString(36).slice(2,5),cat:$("#acat").value,name,price});
-  save();$("#aname").value="";$("#aprice").value="";renderList();$("#aname").focus();
-});
-$("#q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();page=0;renderList()});
-$("#cash").addEventListener("input",updateChange);
-init();
-</script>
-</body>
-</html>
+    :`<button class="row item" data-a="add" data-id="${p.id}"><span class="n">${esc(
